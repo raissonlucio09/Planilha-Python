@@ -3,7 +3,6 @@
 Projeto em Python que lê uma planilha de vendas e gera um relatório pronto,
 sem precisar fazer conta na mão no Excel.
 
-**Autor:** Raisson Lúcio da Silva — estudante de Análise e Desenvolvimento de Sistemas (Uninove)
 
 ## O que ele faz
 
@@ -18,15 +17,15 @@ sem precisar fazer conta na mão no Excel.
 ## Tecnologias
 
 - Python
-- pandas (leitura e resumo dos dados)
-- openpyxl (criação da planilha e do gráfico)
+- pandas
+- openpyxl
 
 ## Como rodar
 
-```bash
+  bash
 pip install pandas openpyxl
 python automatizador.py
-```
+
 
 É só deixar a planilha `vendas.xlsx` na mesma pasta do script e rodar.
 O relatório sai pronto em `relatorio.xlsx`.
