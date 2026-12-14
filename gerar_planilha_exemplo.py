@@ -1,6 +1,3 @@
-# Gera a planilha de vendas de exemplo (vendas.xlsx)
-# Rode este arquivo uma vez se quiser testar o automatizador
-# sem ter uma planilha de vendas de verdade.
 
 import random
 import pandas as pd
